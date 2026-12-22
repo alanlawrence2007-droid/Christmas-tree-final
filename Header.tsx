@@ -1,0 +1,3 @@
+import { TreePine } from 'lucide-react';
+type Props={onCreate:()=>void; onHome:()=>void};
+export default function Header({onCreate,onHome}:Props){return <header className="site-header"><button className="brand" onClick={onHome}><span className="brand-mark"><TreePine size={23}/></span>Gift<span className="brand-gold">Tree</span></button><nav className="desktop-nav"><a href="#how">How it works</a><a href="#features">Features</a><button className="button button-primary button-small" onClick={onCreate}>Create your tree <span>↗</span></button></nav><button className="mobile-create button button-primary button-small" onClick={onCreate}>Create tree</button></header>}
